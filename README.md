@@ -8,9 +8,20 @@
 
 **Software Engineering · AI Systems · Automation · Digital Innovation**
 
+[![Official Website](https://img.shields.io/badge/Ophireum_Multimedia-007F91?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ophireummultimedia.com/)
 [![Portfolio](https://img.shields.io/badge/Interactive_Portfolio-071827?style=for-the-badge&logo=githubpages&logoColor=26DCE5)](https://danilodelacruz0909-cloud.github.io/danilodelacruz0909-cloud/)
 [![GitHub](https://img.shields.io/badge/Public_Repositories-071827?style=for-the-badge&logo=github&logoColor=26DCE5)](https://github.com/danilodelacruz0909-cloud?tab=repositories)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-071827?style=for-the-badge&logo=linkedin&logoColor=26DCE5)](https://www.linkedin.com/in/leodenis-languisan/)
+
+</div>
+
+## Featured website / Ophireum Multimedia
+
+<div align="center">
+
+<a href="https://ophireummultimedia.com/"><img width="100%" src="./assets/website-showcase.svg" alt="Ophireum Multimedia — visit official website"/></a>
+
+[**Explore the official Ophireum Multimedia website**](https://ophireummultimedia.com/)
 
 </div>
 
