@@ -1,0 +1,27 @@
+name: Profile intelligence
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile-intelligence.yml','scripts/profile_metrics.py']
+  schedule:
+    - cron: '41 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-intelligence
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/profile_metrics.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: profile-intelligence
+          build_dir: generated
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

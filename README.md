@@ -1,3 +1,85 @@
+<div align="center">
+
+<img width="100%" alt="Animated software engineering technology network" src="./assets/technology.svg"/>
+
+[![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=26DCE5&center=true&vCenter=true&width=800&lines=Leodenis+Languisan+%7C+Software+Engineer;Artificial+Intelligence+%26+Automation;Software+Architecture+%26+Development;Design+%E2%86%92+Build+%E2%86%92+Verify+%E2%86%92+Evolve)](https://github.com/danilodelacruz0909-cloud)
+
 # Leodenis Languisan
 
-AI engineering and software architecture.
+**Software Engineering · AI Systems · Automation · Digital Innovation**
+
+[![Portfolio](https://img.shields.io/badge/Interactive_Portfolio-071827?style=for-the-badge&logo=githubpages&logoColor=26DCE5)](https://danilodelacruz0909-cloud.github.io/danilodelacruz0909-cloud/)
+[![GitHub](https://img.shields.io/badge/Public_Repositories-071827?style=for-the-badge&logo=github&logoColor=26DCE5)](https://github.com/danilodelacruz0909-cloud?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-071827?style=for-the-badge&logo=linkedin&logoColor=26DCE5)](https://www.linkedin.com/in/leodenis-languisan/)
+
+</div>
+
+## 01 / Engineering identity
+
+I build and explore reliable software, intelligent systems and automation. This workspace shares public engineering projects, experimental technologies and verifiable development activity.
+
+```text
+MISSION   → Solve real problems through purposeful software
+DESIGN    → Build secure, maintainable architectures
+AUTOMATE  → Improve workflows with AI and practical tooling
+VERIFY    → Test, measure and continuously improve
+```
+
+## 02 / Interactive technology network
+
+<img width="100%" alt="Animated neural intelligence network" src="./assets/neural-network.svg"/>
+
+<div align="center">
+
+**Software & application development**
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,react,nodejs,html,css,vite" alt="Python, TypeScript, JavaScript, React, Node.js, HTML, CSS and Vite"/>
+
+**Infrastructure & engineering tools**
+
+<img src="https://skillicons.dev/icons?i=postgres,git,github,githubactions,vscode" alt="PostgreSQL, Git, GitHub, GitHub Actions and VS Code"/>
+
+</div>
+
+## 03 / Public GitHub metrics
+
+<div align="center">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=danilodelacruz0909-cloud&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub developer statistics"/>
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=danilodelacruz0909-cloud&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak statistics"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=danilodelacruz0909-cloud&amp;bg_color=081521&amp;color=26DCE5&amp;line=26DCE5&amp;point=ffffff&amp;hide_border=true" alt="Contribution activity graph"/>
+</div>
+
+## 04 / Animated contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danilodelacruz0909-cloud/danilodelacruz0909-cloud/contribution-snake/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danilodelacruz0909-cloud/danilodelacruz0909-cloud/contribution-snake/snake-light.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/danilodelacruz0909-cloud/danilodelacruz0909-cloud/contribution-snake/snake-dark.svg" alt="Custom animated contribution snake"/>
+</picture>
+
+## 05 / 3D contribution city · Pac-Man · Developer intelligence
+
+<div align="center">
+<img width="100%" src="https://raw.githubusercontent.com/danilodelacruz0909-cloud/danilodelacruz0909-cloud/profile-intelligence/city.svg" alt="Contribution history represented as an isometric city"/>
+<img width="100%" src="https://raw.githubusercontent.com/danilodelacruz0909-cloud/danilodelacruz0909-cloud/profile-intelligence/pacman.svg" alt="Animated Pac-Man on the contribution matrix"/>
+<img width="100%" src="https://raw.githubusercontent.com/danilodelacruz0909-cloud/danilodelacruz0909-cloud/profile-intelligence/metrics.svg" alt="Verified repository and contribution metrics"/>
+<img width="100%" src="https://raw.githubusercontent.com/danilodelacruz0909-cloud/danilodelacruz0909-cloud/profile-intelligence/milestones.svg" alt="Verified contribution milestones"/>
+</div>
+
+*These visuals use this account's actual public GitHub activity. New repositories may initially have limited activity. Generated assets appear after successful workflow execution.*
+
+## 06 / Projects & developer command center
+
+Explore the [live project portfolio](https://danilodelacruz0909-cloud.github.io/danilodelacruz0909-cloud/), with a searchable public repository directory, read-only GitHub telemetry and a basic FAQ portfolio assistant. The chatbot is **not** a connected generative AI model; private admin controls and API keys are not exposed.
+
+[Browse public repositories](https://github.com/danilodelacruz0909-cloud?tab=repositories) · [Workflow status](https://github.com/danilodelacruz0909-cloud/danilodelacruz0909-cloud/actions) · [Profile source](https://github.com/danilodelacruz0909-cloud/danilodelacruz0909-cloud)
+
+---
+
+<div align="center">
+
+**LEODENIS / CLOUD ENGINEERING**
+
+*Engineering intelligence. Building for the future.*
+
+</div>
