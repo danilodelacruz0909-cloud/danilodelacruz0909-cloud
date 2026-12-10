@@ -1,0 +1,25 @@
+name: Engineering showcase
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+  push:
+    paths:
+      - 'scripts/engineering_showcase.py'
+      - '.github/workflows/engineering-showcase.yml'
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/engineering_showcase.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: engineering-data
+          build_dir: engineering-data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
