@@ -13,7 +13,10 @@ grid=label(24,28,'PAC-MAN / CONTRIBUTION MATRIX')
 for i,w in enumerate(cal['weeks']):
  for j,d in enumerate(w['contributionDays']):
   n=d['contributionCount']; x=30+i*17;y=65+j*27; h=min(65,n*4)
-  if n: city+=f'<path d="M{x} {y} l9 -5 9 5 -9 5z M{x} {y} v{-h} l9 -5 9 5 v{h} l-9 5z" fill="#147d91" stroke="#39dce5" stroke-width=".6"/>'
+  # Draw a low-profile tile for days with zero contributions; only actual activity grows buildings.
+  city+=f'<polygon points="{x},{y} {x+9},{y-5} {x+18},{y} {x+9},{y+5}" fill="{["#163746","#1b6170","#238a9c","#26dce5"][min(3,n)]}" stroke="#317180" stroke-width=".4"/>'
+  if n:
+   city+=f'<polygon points="{x},{y} {x+9},{y+5} {x+9},{y+5-h} {x},{y-h}" fill="#125567"/><polygon points="{x+9},{y+5} {x+18},{y} {x+18},{y-h} {x+9},{y+5-h}" fill="#2394a9"/><polygon points="{x},{y-h} {x+9},{y-5-h} {x+18},{y-h} {x+9},{y+5-h}" fill="#39dce5"/>'
   grid+=f'<rect x="{x}" y="{y}" width="13" height="13" rx="2" fill="{["#172b38","#165565","#18899b","#26dce5"][min(3,n)]}"/>'
 grid+='<g><animateTransform attributeName="transform" type="translate" from="0 0" to="900 0" dur="8s" repeatCount="indefinite"/><path d="M30 72 L42 64 A14 14 0 1 0 42 80 Z" fill="#ffd84a"/></g>'
 save('city.svg',city);save('pacman.svg',grid)
