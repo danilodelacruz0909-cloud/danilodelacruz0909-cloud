@@ -143,3 +143,9 @@ These animated reference designs illustrate engineering approaches, not live inf
 ## 10 / Professional contact center
 
 [Official website](https://ophireummultimedia.com/) · [LinkedIn](https://www.linkedin.com/in/leodenis-languisan/) · [GitHub](https://github.com/danilodelacruz0909-cloud) · [Related GitHub portfolio](https://github.com/OphireumTechnology)
+
+## 11 / Advanced engineering workspace
+
+[Developer workspace, 3D universe and API playground](https://danilodelacruz0909-cloud.github.io/danilodelacruz0909-cloud/lab.html) (requires Pages activation) · [Knowledge base and case study](./docs/engineering-lab.md) · [Public portfolio JSON API](https://raw.githubusercontent.com/danilodelacruz0909-cloud/danilodelacruz0909-cloud/public-data/portfolio.json) · [Repository health and website checks](https://github.com/danilodelacruz0909-cloud/danilodelacruz0909-cloud/blob/public-data/status.md)
+
+The workspace includes a JSON validator, SHA-256 tool, public API explorer and printable professional profile. The existing FAQ assistant is not a generative AI service. Security checks are limited to syntax and XML validation; no security certification is claimed.

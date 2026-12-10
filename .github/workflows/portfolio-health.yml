@@ -1,0 +1,24 @@
+name: Portfolio health
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 3 * * *'
+  push:
+    paths:
+      - 'scripts/portfolio_health.py'
+      - '.github/workflows/portfolio-health.yml'
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m compileall -q scripts
+      - run: python3 scripts/portfolio_health.py
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: public-data
+          build_dir: public-data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
