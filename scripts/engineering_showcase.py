@@ -18,9 +18,10 @@ news=['# Engineering reading feed','Updated '+now,'']
 for url in ['https://github.blog/engineering/feed/','https://blog.python.org/feeds/posts/default']:
  try:
   root=ET.fromstring(get(url)); items=root.findall('.//item') or root.findall('{http://www.w3.org/2005/Atom}entry')
+  if not items: news.append('- No articles returned: '+url)
   for item in items[:5]:
    title=item.findtext('title') or item.findtext('{http://www.w3.org/2005/Atom}title') or 'Article'; link=item.findtext('link'); atom=item.find('{http://www.w3.org/2005/Atom}link'); link=link or (atom.get('href') if atom is not None else '')
-   if link.startswith('https://') and not any(c in link for c in ' <>\\n\\r'): news.append('- '+html.escape(title).replace('[','(').replace(']',')').replace('\n',' ')+' — '+link)
+   if link.startswith('https://') and not any(c in link for c in ' <>\t'+chr(10)+chr(13)): news.append('- '+html.escape(title).replace('[','(').replace(']',')').replace('\n',' ')+' — '+link)
  except Exception: news.append('- Feed unavailable: '+url)
 (out/'news.md').write_text('\n'.join(news)+'\n')
 ET.parse(out/'dashboard.svg')
