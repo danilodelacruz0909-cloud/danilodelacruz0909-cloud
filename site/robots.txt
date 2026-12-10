@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danilodelacruz0909-cloud.github.io/danilodelacruz0909-cloud/sitemap.xml
